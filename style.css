@@ -6,8 +6,14 @@
     box-sizing: border-box;
 }
 
-h1, h2, h3, h4, h5, h6, p {
-    margin: 0; 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
     padding: 0;
 }
 
@@ -47,20 +53,21 @@ section.info {
     flex-direction: column;
     justify-content: space-between;
     background-color: white;
-    padding: 2em;
+    padding: 2rem;
     border-radius: 0 10px 10px 0;
 }
 
 .text-content {
-    margin-bottom: 1em; 
+    margin-bottom: 1em;
 }
 
 h1.title {
     color: hsl(190, 020%, 18%);
     font-family: 'Fraunces';
+    font-size: 2rem;
     font-weight: 700;
     max-width: 7em;
-    padding: 0.6em 0 0.6em 0;
+    padding: 0.7em 0 0.7em 0;
     line-height: 1em;
 }
 
@@ -69,14 +76,14 @@ h2 {
     font-family: 'Montserrat';
     font-weight: 400;
     letter-spacing: 0.3em;
-    font-size: 82%;
+    font-size: 0.8rem;
 }
 
 p {
     color: hsl(228, 12%, 48%);
-    max-width: 16em;
+    max-width: 16rem;
     font-family: 'Montserrat';
-    font-size: 14px;
+    font-size: 0.85rem;
     line-height: 1.6em;
 }
 
@@ -87,14 +94,14 @@ div.price {
     gap: 1.3em;
     font-family: 'Fraunces';
     color: hsl(158, 36%, 37%);
-    /* padding: 1.3em 0 1.3em 0; */
+    margin-top: 0.3rem;
 }
 
 button.add-to-cart-button {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.7em;
+    gap: 0.7rem;
     width: 100%;
     max-width: 17.5em;
     height: 3.5em;
@@ -102,7 +109,7 @@ button.add-to-cart-button {
     color: hsl(0, 0%, 100%);
     font-family: 'Montserrat';
     font-weight: 700;
-    border-radius: 0.5em;
+    border-radius: 0.5rem;
     border: none;
     transition: background-color 0.3s;
     font-size: 14px;
@@ -120,10 +127,6 @@ img.cart-icon {
 }
 
 @media screen and (max-width: 600px) {
-
-    /* body {
-        background-color: hsl(30, 38%, 92%);
-    } */
 
     main.container {
         display: flex;
@@ -154,7 +157,7 @@ img.cart-icon {
     }
 
     .text-content {
-        margin-bottom: 1em; 
+        margin-bottom: 1em;
     }
 
     h2 {
